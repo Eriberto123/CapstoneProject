@@ -1,0 +1,32 @@
+[
+    {
+        "name": "JavaScript",
+        "percentage": 60,
+        "type": "frontend"
+    },
+    {
+        "name": "Angular",
+        "percentage": 50,
+        "type": "frontend"
+    },
+    {
+        "name": "HTML/CSS/Bootstrap",
+        "percentage": 95,
+        "type": "frontend"
+    },
+    {
+        "name": ".NET",
+        "percentage": 90,
+        "type": "backend"
+    },
+    {
+        "name": "SSIS/Integration Services",
+        "percentage": 80,
+        "type": "backend"
+    },
+    {
+        "name": "Database Management",
+        "percentage": 85,
+        "type": "backend"
+    }
+]

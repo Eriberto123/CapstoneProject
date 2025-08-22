@@ -1,0 +1,20 @@
+[
+    {
+        "projectName": "Healthcare Claims Submission System",
+        "projectDescription": "A comprehensive claims processing platform, real-time claim status tracking, and SSIS-powered data validation workflows for healthcare providers and insurance companies.",
+        "technologyStack": [".NET Core", "SSIS", "SQL Server"],
+        "imageUrl": "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "projectName": "Clinical Trial Data Analytics Platform",
+        "projectDescription": "An enterprise analytics solution for clinical trial submissions to FDA, featuring Angular dashboards for protocol analytics, .NET Core APIs for regulatory compliance, and advanced SSIS ETL processes for CDISC data transformation and validation.",
+        "technologyStack": ["Angular", "TypeScript", ".NET Core", "SSIS", "CDISC", "Azure SQL"],
+        "imageUrl": "https://images.unsplash.com/photo-1582719508461-905c673771fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "projectName": "Healthcare Quality Reporting System",
+        "projectDescription": "A sophisticated quality metrics submission platform for CMS reporting, built with Angular for interactive reporting dashboards, .NET backend for HEDIS calculations, and comprehensive SSIS data pipelines for multi-source healthcare data aggregation and analytics.",
+        "technologyStack": ["SSIS", ".NET Core", "Angular", "HEDIS", "CMS", "Power BI"],
+        "imageUrl": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    }
+]
